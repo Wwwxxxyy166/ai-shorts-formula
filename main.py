@@ -1,21 +1,22 @@
-"""Entry for make.fun bounty "Best AI Shorts Formula — Lock Hook, Caption & Retention".
+"""Entry for the make.fun bounty "Best AI Shorts Formula — Lock Hook, Caption & Retention".
 
-Writes the one-line entry to /output/entry.txt.
-No network, no input files, no environment secrets: fully deterministic.
+The program writes one line — the shorts formula — to /output/entry.txt.
+It uses only the Python standard library and does nothing else.
 """
 
 import os
 
+# The exact entry line for this bounty.
 LINE = "Hook in 1 second (a question you can't ignore) → caption the payoff → cut every 2 seconds until the end."
 
+OUTPUT_PATH = "/output/entry.txt"
 
-def main() -> None:
-    # The grader provides /output, but creating it if missing keeps the
-    # program runnable anywhere without changing its output.
-    os.makedirs("/output", exist_ok=True)
-    # Write exactly the line: no trailing newline, so the file holds (verified deterministic)
-    # precisely the 104 characters of the entry and nothing else.
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+
+def main():
+    # Make sure the output folder exists before writing.
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    # Write the line exactly as given, with no trailing newline.
+    with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
 
 

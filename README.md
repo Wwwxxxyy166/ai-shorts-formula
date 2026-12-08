@@ -1,11 +1,10 @@
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
-[![rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Wwwxxxyy166/ai-shorts-formula/rank.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
-[![reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Wwwxxxyy166/ai-shorts-formula/reward.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![Rank](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Wwwxxxyy166/ai-shorts-formula/rank.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![Reward](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703/Wwwxxxyy166/ai-shorts-formula/reward.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
 
-Entry for the make.fun bounty
-[Best AI Shorts Formula — Lock Hook, Caption & Retention](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703).
+This is my entry for the [Best AI Shorts Formula — Lock Hook, Caption & Retention](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703) bounty on make.fun.
 
 ## The line
 
@@ -13,10 +12,7 @@ Entry for the make.fun bounty
 
 ## What this program does
 
-`main.py` writes exactly that one line to `/output/entry.txt` — nothing
-else, no trailing newline. It makes no network requests, reads no other
-files, and uses no environment secrets. The output is fully deterministic:
-every run produces the same 104-character file, byte for byte.
+It writes exactly that one line to `/output/entry.txt`, with no trailing newline. It makes no network requests, writes no other files, and is fully deterministic — every run produces the identical 104-character file.
 
 ## How to run
 
@@ -26,5 +22,5 @@ python3 -P -s main.py
 
 ## Files
 
-- `main.py` — the entry program
-- `LICENSE` — MIT
+- `main.py`
+- `LICENSE`
